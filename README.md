@@ -13,13 +13,15 @@ A festive and interactive Christmas-themed web experience built with **React and
 
 - React
 - Vite
+- Framer motion
 - JavaScript
 - CSS
 
 ## 📸 Screenshots
 
 ### Home Page
-<img width="1887" height="910" alt="image" src="https://github.com/user-attachments/assets/0ccb3107-c540-4773-abce-20bfe1847a47" />
+<img width="1887" height="906" alt="image" src="https://github.com/user-attachments/assets/6b11697b-5663-412d-b6b8-4fda32eb993e" />
+
 
 ### Main Experience
 <img width="1888" height="907" alt="image" src="https://github.com/user-attachments/assets/9a459561-060a-4eac-a541-d13743edf2a3" />
