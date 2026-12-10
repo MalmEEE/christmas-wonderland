@@ -1,16 +1,56 @@
-# React + Vite
+# 🎄 Christmas Wonderland
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A festive and interactive Christmas-themed web experience built with **React and Vite**.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Beautiful Christmas-themed design
+- Interactive user interface
+- Festive animations and visuals
+- Responsive design
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## 📸 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Home Page
+<img width="1887" height="910" alt="image" src="https://github.com/user-attachments/assets/0ccb3107-c540-4773-abce-20bfe1847a47" />
+
+### Main Experience
+<img width="1888" height="907" alt="image" src="https://github.com/user-attachments/assets/9a459561-060a-4eac-a541-d13743edf2a3" />
+
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd christmas-wonderland
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## 👩‍💻 Author
+
+Created with ❤️ for the Christmas season.
