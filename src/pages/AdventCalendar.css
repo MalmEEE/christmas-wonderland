@@ -1,0 +1,155 @@
+
+.advent-page {
+  min-height: 100vh;
+  padding: 80px 8%;
+  background:
+    radial-gradient(circle at top, rgba(23, 75, 58, 0.25), transparent 45%),
+    var(--color-midnight);
+}
+
+.advent-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.advent-header span {
+  color: var(--color-gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.advent-header h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 20px 0;
+}
+
+.advent-header p {
+  color: var(--color-text-secondary);
+}
+
+.advent-progress {
+  text-align: center;
+  color: var(--color-gold);
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.advent-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.advent-door {
+  min-height: 130px;
+  border: 1px solid rgba(232, 189, 105, 0.35);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #142A45, #0D1F38);
+  color: var(--color-gold);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.advent-door span {
+  font-family: var(--font-heading);
+  font-size: 35px;
+}
+
+.advent-door small {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.advent-door.opened {
+  background: rgba(23, 75, 58, 0.5);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-gold);
+}
+
+.surprise-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.75);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.surprise-modal {
+  width: 100%;
+  max-width: 450px;
+  padding: 45px 30px;
+  border: 1px solid rgba(232, 189, 105, 0.5);
+  border-radius: 22px;
+  background: #0D1F38;
+  text-align: center;
+  position: relative;
+}
+
+.close-surprise {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+}
+
+.surprise-gift {
+  color: var(--color-gold);
+  margin: 0 auto 20px;
+}
+
+.surprise-modal span {
+  color: var(--color-gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.surprise-modal h2 {
+  font-family: var(--font-heading);
+  margin: 18px 0;
+}
+
+.surprise-modal p {
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.surprise-button {
+  padding: 13px 30px;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-gold);
+  color: var(--color-midnight);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .advent-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .advent-door {
+    min-height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .advent-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

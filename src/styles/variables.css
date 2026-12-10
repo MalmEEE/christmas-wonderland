@@ -1,0 +1,59 @@
+
+:root {
+  /* Background colours */
+  --color-midnight: #071426;
+  --color-deep-blue: #0D1F38;
+  --color-surface: #142A45;
+
+  /* Brand colours */
+  --color-gold: #E8BD69;
+  --color-evergreen: #174B3A;
+  --color-christmas-red: #B8323C;
+  --color-ice-blue: #A8D8F0;
+
+  /* Text colours */
+  --color-text-primary: #F4F7FC;
+  --color-text-secondary: #AAB8CA;
+
+  /* Typography */
+  --font-primary: 'Poppins', sans-serif;
+  --font-heading: 'Cinzel', serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Borders */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Effects */
+  --shadow-gold: 0 0 25px rgba(232, 189, 105, 0.2);
+
+  /* Layout */
+  --container-width: 1200px;
+}
+
+/* Midnight Wonderland - Default Theme */
+[data-theme='midnight'] {
+  --color-midnight: #071426;
+  --color-deep-blue: #0D1F38;
+  --color-surface: #142A45;
+  --color-gold: #E8BD69;
+  --color-text-primary: #F4F7FC;
+  --color-text-secondary: #AAB8CA;
+}
+
+/* Snowy Christmas Theme */
+[data-theme='snowy'] {
+  --color-midnight: #EAF4FC;
+  --color-deep-blue: #D6EAF8;
+  --color-surface: #FFFFFF;
+  --color-gold: #4A90B8;
+  --color-text-primary: #17324D;
+  --color-text-secondary: #526B82;
+}

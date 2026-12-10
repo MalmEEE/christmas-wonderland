@@ -1,0 +1,65 @@
+
+.countdown-section {
+  padding: 90px 8%;
+  text-align: center;
+  background: var(--color-deep-blue);
+}
+
+.countdown-subtitle {
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.countdown-section h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 45px;
+}
+
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.countdown-card {
+  width: 140px;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(232, 189, 105, 0.25);
+  border-radius: 16px;
+  box-shadow: var(--shadow-gold);
+}
+
+.countdown-value {
+  color: var(--color-gold);
+  font-size: 42px;
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+
+.countdown-label {
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .countdown-card {
+    width: calc(50% - 10px);
+    min-height: 110px;
+  }
+
+  .countdown-value {
+    font-size: 34px;
+  }
+}

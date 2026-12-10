@@ -1,0 +1,56 @@
+
+.village-card {
+  padding: 30px;
+  min-height: 280px;
+  background: rgba(20, 42, 69, 0.8);
+  border: 1px solid rgba(232, 189, 105, 0.15);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: border-color 0.3s ease;
+}
+
+.village-card:hover {
+  border-color: var(--color-gold);
+}
+
+.village-card-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.village-card h3 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  margin-bottom: 12px;
+  color: var(--color-gold);
+}
+
+.village-card p {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.village-card-button {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--color-gold);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.village-card-button {
+  text-decoration: none;
+}

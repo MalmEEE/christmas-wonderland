@@ -1,0 +1,132 @@
+
+.navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(7, 20, 38, 0.85);
+  border-bottom: 1px solid rgba(232, 189, 105, 0.15);
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar-logo svg {
+  filter: drop-shadow(0 0 8px rgba(232, 189, 105, 0.6));
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-logo:hover {
+  color: #ffdc91;
+}
+
+.navbar-logo:hover svg {
+  filter: drop-shadow(0 0 18px rgba(232, 189, 105, 1));
+  transform: scale(1.15);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links a {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: var(--color-gold);
+}
+
+.music-button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(232, 189, 105, 0.4);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-gold);
+  transition: all 0.3s ease;
+}
+
+.music-button:hover {
+  background: var(--color-gold);
+  color: var(--color-midnight);
+  box-shadow: 0 0 15px rgba(232, 189, 105, 0.5);
+  transform: scale(1.1);
+}
+
+.music-button:has(svg) {
+  position: relative;
+}
+
+.music-button.music-playing {
+  animation: musicPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes musicPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(232, 189, 105, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(232, 189, 105, 0.8);
+  }
+}
+
+.theme-button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold);
+  background: var(--color-surface);
+  color: var(--color-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.theme-button:hover {
+  transform: rotate(20deg) scale(1.1);
+  box-shadow: 0 0 15px rgba(232, 189, 105, 0.5);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .navbar-logo {
+    font-size: 15px;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+}
